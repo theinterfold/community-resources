@@ -1,0 +1,83 @@
+
+name: Submit a Community Project
+description: Share your project with the Interfold ecosystem.
+title: "[Project Submission]: "
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for building with Interfold!
+        Tell us about your project below.
+
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+
+  - type: input
+    id: builder-name
+    attributes:
+      label: Builder or team name
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Project category
+      options:
+        - E3 Applications
+        - Operator Tools
+        - Dashboards and Analytics
+        - Developer Tools
+        - Integrations
+        - Research and Education
+        - Creative Projects
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Project description
+      description: >
+        Describe your project, its key features and how
+        it contributes to the Interfold ecosystem.
+    validations:
+      required: true
+
+  - type: input
+    id: repository
+    attributes:
+      label: GitHub repository or website
+      placeholder: https://
+    validations:
+      required: true
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: Project status
+      options:
+        - Concept or idea
+        - In development
+        - Working prototype
+        - Live or production
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots, demo or additional resources
+      description: Share any relevant visual materials or links.
+
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Publication consent
+      options:
+        - label: I agree to have my project featured in the Interfold Community Resources repository.
+          required: true
